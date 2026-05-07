@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MichBall | Publicista & Diseñadora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js"></script>
+</head>
+<body>
+
+  <!-- Floating Background Spheres -->
+  <div class="floating-bg" aria-hidden="true">
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+    <span class="bubble b5"></span>
+  </div>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a href="#" class="logo">
+        <span class="logo-mich">Mich</span><span class="logo-ball">Ball</span>
+        <small class="logo-sub">Diseñadora Publicitaria</small>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#biografia">Biografía</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#portafolio">Portafolio</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-socials">
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+ <!-- ======================== HERO SLIDER ======================== -->
+    <section class="hero" id="inicio" aria-label="Hero Carrusel">
+
+      <!-- Global arrows (outside slides so always visible) -->
+      <button class="slider-arrow prev" id="sliderPrev" aria-label="Anterior">&#8249;</button>
+      <button class="slider-arrow next" id="sliderNext" aria-label="Siguiente">&#8250;</button>
+
+      <div class="slider-track">
+
+        <!-- ===== SLIDE 1: Fondo BLANCO — texto izq, foto+marca der ===== -->
+        <div class="slide slide--white active" data-slide="0">
+          <div class="slide-inner container">
+            <!-- LEFT: text block -->
+            <div class="slide-left">
+              <h1 class="slide-title">Hola, soy Michelle!</h1>
+              <p class="slide-tagline">Convierte ideas en resultados.</p>
+              <p class="slide-desc">Mi enfoque genera un mayor impacto y crece tu firma.</p>
+              <a href="#biografia" class="btn-primary">Leer más</a>
+            </div>
+            <!-- RIGHT: photo overlapping brand text -->
+            <div class="slide-right">
+              <div class="brand-backdrop">
+                <span class="bb-mich">MICH</span>
+                <div class="bb-photo">
+                  <img src="img/michelle.png" alt="Michelle Badillo" />
+                </div>
+                <span class="bb-ball">BALL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== SLIDE 2: Fondo ROSA SÓLIDO — solo foto+marca centrada, botón abajo ===== -->
+        <div class="slide slide--pink" data-slide="1">
+          <div class="slide-inner slide-inner--centered">
+            <div class="brand-backdrop brand-backdrop--centered">
+              <span class="bb-mich">MICH</span>
+              <div class="bb-photo">
+                <img src="img/michelle.png" alt="Michelle Badillo" />
+              </div>
+              <span class="bb-ball">BALL</span>
+            </div>
+            <a href="#biografia" class="btn-primary btn-primary--white">Leer más</a>
+          </div>
+        </div>
+
+        <!-- ===== SLIDE 3: Fondo CUADRICULADO — texto izq, foto+marca der ===== -->
+        <div class="slide slide--gingham" data-slide="2">
+          <div class="slide-inner container">
+            <!-- LEFT: text block -->
+            <div class="slide-left">
+              <h1 class="slide-title">Hola, soy Michelle!</h1>
+              <p class="slide-tagline">Mi enfoque combina creatividad y personalidad al detalle.</p>
+              <p class="slide-desc">Lo que te permite tomar experiencias de marca coherentes, que crean conexión y generan crecimiento.</p>
+              <a href="#biografia" class="btn-primary">Leer más</a>
+            </div>
+            <!-- RIGHT: photo overlapping brand text -->
+            <div class="slide-right">
+              <div class="brand-backdrop">
+                <span class="bb-mich">MICH</span>
+                <div class="bb-photo">
+                  <img src="img/michelle.png" alt="Michelle Badillo" />
+                </div>
+                <span class="bb-ball">BALL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.slider-track -->
+
+      <!-- Dots -->
+      <div class="slider-dots" role="tablist" aria-label="Navegación del carrusel">
+        <button class="dot active" data-index="0" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+        <button class="dot" data-index="1" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+        <button class="dot" data-index="2" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+      </div>
+
+    </section><!-- /.hero -->
+
+
+
+    <!-- ======================== ABOUT ======================== -->
+    <section class="about" id="biografia" aria-label="Acerca de mí">
+      <div class="container">
+        <h2 class="section-title">ACERCA DE MI</h2>
+        <div class="about-text">
+          <p>Soy Michelle Tatiana Badillo Pérez, publicista y diseñadora publicitaria. Me especializo en crear soluciones visuales atractivas y estratégicas que permitan a las marcas destacarse y conectar con su público.</p>
+          <p>Además, me desempeño como fotógrafa publicitaria, creando contenido visual de alto impacto que fortalece la identidad de marca y comunica de manera estratégica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== BRAND DIVIDER ======================== -->
+    <div class="brand-divider" aria-hidden="true">
+      <h2 class="brand-name">MichBall</h2>
+      <div class="brand-ornament">
+        <span class="orn-line"></span>
+        <span class="orn-heart"><i class="fas fa-heart"></i></span>
+        <span class="orn-line"></span>
+      </div>
+    </div>
+
+    <!-- ======================== SERVICES ======================== -->
+    <section class="services" id="servicios" aria-label="Servicios">
+      <div class="container">
+        <h2 class="section-title pink-bg-title">SERVICIOS</h2>
+        <div class="services-grid">
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Identidad Visual</h3>
+            <p>Diseño logotipos y paletas de color y tipografías que crean una imagen visual que te hace destacar.</p>
+          </div>
+
+          <div class="service-card featured">
+            <div class="service-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Diseño Publicitario</h3>
+            <p>Creo piezas gráficas que comunican tu mensaje con un alto impacto visual estratégico.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Fotografía</h3>
+            <p>Tu marca contiene alto detalle que te ayuda a resaltar con un contenido de alto impacto en los medios.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PORTFOLIO ======================== -->
+    <section class="portfolio" id="portafolio" aria-label="Portafolio">
+      <div class="container">
+        <h2 class="section-title">PORTAFOLIO</h2>
+        <div class="portfolio-grid">
+          <div class="portfolio-item">
+            <img src="img/portafolio1.JPG" alt="Proyecto 1" loading="lazy" />
+            <div class="portfolio-overlay"><span>Ver proyecto</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="img/portafolio2.JPG" alt="Proyecto 2" loading="lazy" />
+            <div class="portfolio-overlay"><span>Ver proyecto</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="img/portafolio3.JPG" alt="Proyecto 3" loading="lazy" />
+            <div class="portfolio-overlay"><span>Ver proyecto</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="img/portafolio4.JPG" alt="Proyecto 4" loading="lazy" />
+            <div class="portfolio-overlay"><span>Ver proyecto</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="img/portafolio5.jpeg" alt="Proyecto 5" loading="lazy" />
+            <div class="portfolio-overlay"><span>Ver proyecto</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="img/portafolio6.png" alt="Proyecto 6" loading="lazy" />
+            <div class="portfolio-overlay"><span>Ver proyecto</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================== FOOTER / CONTACT ======================== -->
+  <footer class="contact" id="contacto" aria-label="Contacto">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-label">
+          <h2>CONTACTO</h2>
+        </div>
+        <div class="contact-details">
+          <p class="contact-follow">Puedes seguirme en mis redes Sociales:</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon email"><i class="fas fa-envelope"></i></span>
+              <a href="mailto:michelleprofesional@gmail.com">michelleprofesional@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-icon whatsapp"><i class="fab fa-whatsapp"></i></span>
+              <a href="https://wa.me/3168111127">316 811 1127</a>
+            </li>
+            <li>
+              <span class="contact-icon tiktok"><i class="fab fa-tiktok"></i></span>
+              <a href="#">@michelleprofesional1</a>
+            </li>
+            <li>
+              <span class="contact-icon instagram"><i class="fab fa-instagram"></i></span>
+              <a href="#">@michelleprofesional_</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-url">www.pagmichellebadillo.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
